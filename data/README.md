@@ -4,7 +4,7 @@ The site (`index.html`) holds no news. It reads **`briefly.xlsx`** here when it 
 
 ## Updating
 
-Never edit cells by hand from a script. Use the tool, which validates everything, keeps at most 7 editions, proves the spreadsheet reproduces the JSON exactly, and rewrites `version.json`:
+Never edit cells by hand from a script. Use the tool, which validates everything, keeps every edition, proves the spreadsheet reproduces the JSON exactly, and rewrites `version.json`:
 
 ```
 python3 tools/briefly_data.py export data/briefly.xlsx editions.json   # spreadsheet -> JSON {"editions":[newest first]}

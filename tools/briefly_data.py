@@ -17,7 +17,7 @@ from openpyxl.worksheet.table import Table, TableStyleInfo
 from openpyxl.utils import get_column_letter
 
 SCHEMA_VERSION = 1
-MAX_EDITIONS = 7
+MAX_EDITIONS = None  # keep every edition (no cap since 19 November 2026)
 SEP = " | "          # separator for short lists inside one cell
 THEMES = {"geopolitics", "indiapol", "environment", "science", "tech", "economy",
           "literature", "history", "arts", "sport"}
